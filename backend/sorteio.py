@@ -1,6 +1,7 @@
 import random
 
 nomes = []
+
 qtd = int(input("Quantas pessoas vão participar do sorteio? "))
 
 for i in range(1, qtd + 1):
